@@ -1,5 +1,5 @@
 ### Hi there 👋
-
+Don't mind the dog. It's my pet.
 <!--
 **swiftybear/swiftybear** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
