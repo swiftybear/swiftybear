@@ -1,4 +1,4 @@
-### Hi there 👋
+### Hi there 👋 I'm Marlou
 Don't mind the dog. It's my pet.
 <!--
 **swiftybear/swiftybear** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
